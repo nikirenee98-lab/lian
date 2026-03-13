@@ -1,0 +1,5 @@
+{
+  "name": "心动记账 (HeartBeat Ledger)",
+  "description": "A minimalist couple finance and connection app featuring shared expenses, budget tracking, private chat, and shared photo streams.",
+  "requestFramePermissions": []
+}
